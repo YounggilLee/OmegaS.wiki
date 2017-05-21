@@ -8,6 +8,7 @@ The project is to build an application that allows users to write, view, and mod
 [[images/design.PNG]]
 
 **-Data Base Design-**
+Oracle
 [[images/dbTable.PNG]]
 
 **-Query-**
